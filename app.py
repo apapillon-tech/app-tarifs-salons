@@ -60,7 +60,7 @@ if search_term:
             # Affichage des prix en gros et bien visibles
             col1, col2 = st.columns(2)
             with col1:
-                st.success(f"**Vente Agriculteur**\n\n### {row['Prix de vente agriculteur']} €")
+                st.success(f"**Net distributeur**\n\n### {row['Net distributeur']} €")
             with col2:
                 st.info(f"**Port Indicatif**\n\n### {row['Port indicatif']} €")
                 
